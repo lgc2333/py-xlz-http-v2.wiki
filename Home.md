@@ -1,3 +1,8 @@
+视频教程
+----
+
+[点这里](https://www.bilibili.com/video/BV1qy4y1L7q3/)
+
 简单使用教程
 ----
 
